@@ -8,5 +8,6 @@
 * Upgrades
 
 ### 2.0
+* Creating your own currency
 * Vending Machine
 * Trade-in Machine
