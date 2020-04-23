@@ -1,3 +1,12 @@
-Wiki
+# Wiki
 * [Home](https://github.com/Beardlessbrady/Currency-Mod/wiki)
 * [GOC 1.0 vs 2.0](https://github.com/Beardlessbrady/Currency-Mod/wiki/GOC-1.0-vs-2.0,-what-changes-%3F)
+
+### 1.0
+* Vending Machine
+* Exchange Machine
+* Upgrades
+
+### 2.0
+* Vending Machine
+* Trade-in Machine
