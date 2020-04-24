@@ -29,4 +29,4 @@ This is where you have to add the model for the currency, I've left a model you 
 * Open the model file with notepad and change the above redlined part of the model to be the same number as the name of the file.
 ![AddTexture](https://cdn.discordapp.com/attachments/582795039885885481/703187635643875378/Capture_decran_164.png)
 * After that navigate into `currency resource pack > assets > modcurrency > textures > items > currency` and add your texture with the same name as the model we configured above, now you are ready to see your new currency in game!
-https://cdn.discordapp.com/attachments/582795039885885481/703195838314446869/test.png
+![RessourcePackInGame->CustomTextureInGame](https://cdn.discordapp.com/attachments/582795039885885481/703195838314446869/test.png)
