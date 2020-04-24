@@ -1,7 +1,7 @@
 # Use
 The vending machine is a block that lets you sell to other players whatever items you want for the price that you want !
 
-#Interface
+# Interface
 When you click on the Vending Machine, you will get an interface with multiples different buttons:
 ![VendingMachineInterface1](https://cdn.discordapp.com/attachments/582795039885885481/703168005437259796/Capture_decran_159.png)
 * The dark red part is where players put their money to then buy items.
