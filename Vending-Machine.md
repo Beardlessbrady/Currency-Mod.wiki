@@ -20,3 +20,8 @@ After clicking this TRADE button at the top right corner of the interface, you w
 * In the dark red part, you can see that the dollar symbol has turned blue, instead of taking your money that you put in the machine, it will take your profit (all the money that players used to buy your items), you can check your profit amount under your cash amount.
 * And the purple part, who lets you get back in the Trade mode
 # Creative Vending Machine
+For server owners/admins, you have access to a creative only block that lets you create an admin shop. Its purpose is the same as the normal version, but it has some new restock options:
+![CreativeVendingMachineInterface](https://cdn.discordapp.com/attachments/582795039885885481/703175703352574012/Capture_decran_160.png)
+* You get a cool "Creative" next to the Vending Machine's name in the Stock mode =)
+* You can define whenever the selected item should be restocked in seconds
+* And define how many of that item should be restocked
