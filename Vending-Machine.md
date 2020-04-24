@@ -12,7 +12,7 @@ When the Vending Machine is clicked, an interface with multiples different butto
 * **BLUE** - The total money input into the machine for buying items
 * **PURPLE** - The owner of the machine can edit the items and prices by clicking this button
 ## Stock Mode
-After clicking this TRADE button at the top right corner of the interface, you will now be in the stock mode of the machine where you can edit the trades, obviously, with even more buttons :P :
+After clicking the button named 'TRADE' at the top right corner of the interface, the machine will switch to 'STOCK' mode where one can edit the prices, items being sold, and much more :P :
 ![VendingMachineInterfaceStockPart](https://cdn.discordapp.com/attachments/582795039885885481/703168007517765782/Capture_decran_158.png)
 * The green part is where you will be able to sell items
 * In red, you have the item that you want, just drag the item from your inventory in the slot that you want and then left click on it to select it. As you can see on the screen, the stockage isn't limited to 64 items, but to 256 (4 stacks). You can also shift click items in your inventory to refill the ones in the machine
