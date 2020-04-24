@@ -2,7 +2,7 @@
 The vending machine is a block that lets you sell to other players whatever items you want for the price that you want!
 
 # Interface
-## Trade mode
+## Trade Mode
 When the Vending Machine is clicked, an interface with multiples different buttons will open:
 ![VendingMachineInterfaceTradePart](https://cdn.discordapp.com/attachments/582795039885885481/703168005437259796/Capture_decran_159.png)
 * **DARK RED** - Place money here that will be used to buy items. Money can be taken out by clicking the green dollar symbol below
