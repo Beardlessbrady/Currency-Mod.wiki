@@ -10,5 +10,5 @@
 
 ### 2.0
 * [Creating your own currency](https://imgur.com/a/HXz8Bbf)
-* Vending Machine
+* [Vending Machine](https://github.com/Beardlessbrady/Currency-Mod/wiki/Vending-Machine)
 * Trade-in Machine
