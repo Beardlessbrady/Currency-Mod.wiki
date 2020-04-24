@@ -1,16 +1,16 @@
 # Use
-The vending machine is a block that lets you sell to other players whatever items you want for the price that you want !
+The vending machine is a block that lets you sell to other players whatever items you want for the price that you want!
 
 # Interface
 ## Trade part
-When you click on the Vending Machine, you will get an interface with multiples different buttons:
+When the Vending Machine is clicked, an interface with multiples different buttons will open:
 ![VendingMachineInterfaceTradePart](https://cdn.discordapp.com/attachments/582795039885885481/703168005437259796/Capture_decran_159.png)
-* The dark red part is where players put their money to then buy items. You can take it out by clicking the green dollar symbol below
-* The green part is where players can buy items.
-* The red icon is an item that players can buy, if you hover it you can see its price, and if you right click it you will buy it.
-* The orange part is where you can take your items after buying them.
-* The blue part is where you can see the money you put in the machine.
-* And finally, the purple part, the most important one, is where the owner of the machine can edit the items and prices
+* **DARK RED** - Place money here that will be used to buy items. Money can be taken out by clicking the green dollar symbol below
+* **GREEN** - Items available to buy are located here
+* **RED** - An item that players can buy, if hovered over the price of the item will appear. If right clicked the item will be bought for said price
+* **ORANGE** - Items bought can be taken from here
+* **BLUE** - The total money input into the machine for buying items
+* **PURPLE** - The owner of the machine can edit the items and prices by clicking this button
 ## Stock part
 After clicking this TRADE button at the top right corner of the interface, you will now be in the stock mode of the machine where you can edit the trades, obviously, with even more buttons :P :
 ![VendingMachineInterfaceStockPart](https://cdn.discordapp.com/attachments/582795039885885481/703168007517765782/Capture_decran_158.png)
