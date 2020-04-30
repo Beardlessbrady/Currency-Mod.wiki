@@ -7,8 +7,8 @@ Unfortunately the mods are completely incompatible. If you try to upgrade from 1
 Thanks to the latest alphas of the mod, you can now run the 2 versions altogether. This way, you can, thanks to another mod (example: CustomNPCs) trade your old items to the new ones. An example with CustomNPCs:
 - Create a NPC
 - Make him a Trader
-- configure him to exchange an old item, to a new one
-- then ask your players to trade remove the mod after some days
+- Configure him to exchange an old item, to a new one
+- Then ask your players to trade remove the mod after some days
 
 # New features
 Want to know about the new features and the progress about the new version huh? Then you probably want to check out the [Trello](https://trello.com/b/TIjaFASH/currency) !
